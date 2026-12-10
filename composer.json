@@ -27,6 +27,12 @@
         "semitexa-module": {
             "name": "tictactoe",
             "description": "Tic-tac-toe game (UI-skill) played against the OS assistant via the LLM"
+        },
+        "semitexa": {
+            "floors": {
+                "semitexa/core": "next",
+                "semitexa/llm": "next"
+            }
         }
     },
     "keywords": [
