@@ -11,8 +11,8 @@
     ],
     "require": {
         "php": "^8.4",
-        "semitexa/core": ">=2026.09.17.1037 || dev-master",
-        "semitexa/llm": "*",
+        "semitexa/core": ">=2026.12.10.1734 || dev-master",
+        "semitexa/llm": ">=2026.12.10.1734 || dev-master",
         "semitexa/prompt": "*",
         "semitexa/os": "*",
         "semitexa/ssr": "*",
@@ -30,8 +30,8 @@
         },
         "semitexa": {
             "floors": {
-                "semitexa/core": "next",
-                "semitexa/llm": "next"
+                "semitexa/core": "2026.12.10.1734",
+                "semitexa/llm": "2026.12.10.1734"
             }
         }
     },
