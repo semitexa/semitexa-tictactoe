@@ -9,7 +9,7 @@ use Semitexa\Core\Attribute\InjectAsReadonly;
 use Semitexa\Core\Contract\TypedHandlerInterface;
 use Semitexa\Core\Http\Response\ResourceResponse;
 use Semitexa\Llm\Application\Service\LlmProviderResolver;
-use Semitexa\Llm\Application\Service\Planner;
+use Semitexa\Assistant\Application\Service\Planner;
 use Semitexa\Llm\Domain\Model\LlmRequest;
 use Semitexa\Prompt\Application\Service\PromptRenderer;
 use Semitexa\TicTacToe\Application\Payload\Request\TicTacToeMovePayload;
