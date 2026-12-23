@@ -18,8 +18,8 @@ use Semitexa\TicTacToe\Application\Payload\Request\TicTacToeAppPayload;
  * which runs a real LLM completion. The colours, the type and the buttons are the
  * OS's own ({@see OsAppHead}).
  *
- * Her name is not baked in: it can be changed while the window is open, so the
- * page asks /os/preferences for it. Rename her and the game follows.
+ * Her name is not baked in: the page asks /os/preferences for it when it loads,
+ * so a new name shows the next time the window is opened.
  */
 #[AsPayloadHandler(payload: TicTacToeAppPayload::class, resource: ResourceResponse::class)]
 final class TicTacToeAppHandler implements TypedHandlerInterface
