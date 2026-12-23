@@ -45,6 +45,7 @@
       b.className = 'ttt__cell' + (v ? ' filled ' + v.toLowerCase() : '') +
         (winLine && winLine.indexOf(i) !== -1 ? ' win' : '');
       b.textContent = v;
+      b.setAttribute('aria-label', 'Row ' + (Math.floor(i / 3) + 1) + ', column ' + (i % 3 + 1) + ': ' + (v || 'empty'));
       b.disabled = !!v || over || thinking;
       b.dataset.i = i;
       grid.appendChild(b);

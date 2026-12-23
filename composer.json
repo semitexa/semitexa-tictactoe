@@ -33,7 +33,8 @@
             "floors": {
                 "semitexa/core": "2026.12.10.1734",
                 "semitexa/llm": "2026.12.10.1734",
-                "semitexa/assistant": "2026.12.11.0646"
+                "semitexa/assistant": "2026.12.11.0646",
+                "semitexa/os": "next"
             }
         }
     },
